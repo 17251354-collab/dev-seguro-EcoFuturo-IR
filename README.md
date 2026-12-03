@@ -230,7 +230,7 @@ O front-end (site) está hospedado no Netlify, uma das plataformas mais modernas
 - **CDN Global:** Os arquivos do site são distribuídos em servidores (Edge Network) espalhados pelo mundo. Isso significa que, independentemente de onde o usuário esteja, o site carregará de forma extremamente rápida, a partir do servidor mais próximo.
 - **HTTPS Seguro:** A plataforma gerencia e renova automaticamente os certificados de segurança (SSL), garantindo que o site seja sempre acessado via conexão criptografada (https://).
 
-**Acesse a aplicação online: https://ecofuturoesuda.netlify.app
+**Aplicação online:** [https://ecofuturoesuda.netlify.app](https://ecofuturoesuda.netlify.app)
 ---
 
 ## Como Executar (Local)
