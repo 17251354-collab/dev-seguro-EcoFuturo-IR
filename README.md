@@ -287,8 +287,8 @@ npm run test:coverage
 O projeto utiliza **Supabase** como backend:
 - **Autenticação:** Supabase Auth (email/senha, confirmação de email desativada)
 - **Banco:** PostgreSQL com tabelas: `usuario`, `parceiro`, `beneficio`, `atividade`, `emissao_co2`, `conversao_moedas`, `moeda`, `resgate`, `voucher`, `notificacao`, `mensagem`
-- **RLS:** Liberado para todas as operações (anon key)
-- **Trigger:** `on_resgate_insert` cria voucher + movimentação SAIDA na tabela `moeda`
+- **RLS:** Ativo no Supabase; a tabela usuario possui 1 RLS policy.
+- **Triggers:** resgate possui tg_gera_voucher, tg_notifica_resgate e tg_processa_resgate; moeda possui tg_atualiza_saldo_usuario e tg_valida_saldo_suficiente; transferencia possui tg_notifica_transferencia.
 
 A conexão é feita via `supabase-config.js` usando a anon key do projeto.
 
